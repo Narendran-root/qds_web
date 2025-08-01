@@ -1,0 +1,31 @@
+2025-07-30 12:24:00.416: [INFO] VisibilityChanged: 0
+2025-07-30 12:24:00.485: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.487: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.488: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.489: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.491: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.492: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.493: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.495: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.497: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.499: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.500: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:00.517: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2025-07-30 12:24:00.517: [INFO] OnDoneLoading sync enabled: 0
+2025-07-30 12:24:00.527: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-07-30 12:24:03.178: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-07-30 12:24:03.181: [INFO] Primary account changed.
+2025-07-30 12:24:03.181: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2025-07-30 12:24:03.186: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-07-30 12:24:03.377: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-07-30 12:24:08.567: [INFO] Sync initialization duration: 5005ms
+2025-07-30 12:52:49.319: [INFO] VisibilityChanged: 0
+2025-07-30 12:52:49.446: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2025-07-30 12:52:49.446: [INFO] OnDoneLoading sync enabled: 1
+2025-07-30 12:52:55.735: [INFO] Sync initialization duration: 5310ms
+2025-07-31 09:04:30.185: [INFO] VisibilityChanged: 0
+2025-07-31 09:04:30.276: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2025-07-31 09:04:30.276: [INFO] OnDoneLoading sync enabled: 1
+2025-07-31 09:04:34.660: [INFO] Sync initialization duration: 3532ms
+2025-07-31 09:39:24.305: [INFO] VisibilityChanged: 1
+2025-07-31 09:39:33.635: [INFO] VisibilityChanged: 0
